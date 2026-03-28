@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wordle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game">
+    <header>
+      <h1>Wordle</h1>
+    </header>
+    <div id="board-container">
+      <div id="board"></div>
+    </div>
+    <div id="keyboard"></div>
+    <div id="toast-container"></div>
+  </div>
+  <div id="modal-overlay" class="hidden">
+    <div id="modal">
+      <button id="modal-close">&times;</button>
+      <h2 id="modal-title"></h2>
+      <p id="modal-message"></p>
+      <div id="stats">
+        <div class="stat">
+          <span class="stat-value" id="stat-played">0</span>
+          <span class="stat-label">Played</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-win-pct">0</span>
+          <span class="stat-label">Win %</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-streak">0</span>
+          <span class="stat-label">Current Streak</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-max-streak">0</span>
+          <span class="stat-label">Max Streak</span>
+        </div>
+      </div>
+      <div id="guess-distribution">
+        <h3>Guess Distribution</h3>
+        <div id="distribution-bars"></div>
+      </div>
+      <button id="play-again">Play Again</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
